@@ -1,0 +1,9 @@
+<Solution>
+  <Project Path="Core_Data_Tests/Core_Data_Tests.csproj" />
+  <Project Path="Core_Data/Core_Data.csproj" />
+  <Project Path="Core_Godot/Core_Godot.csproj" />
+  <Project Path="Core_Game/Core_Game.csproj" />
+  <Project Path="Core_Godot_Multiplayer/Core_Godot_Multiplayer.csproj" />
+  <Project Path="Core_Godot_Multiplayer_Tests/Core_Godot_Multiplayer_Tests.csproj" />
+  <Project Path="Core_Tests/Core_Tests.csproj" />
+</Solution>

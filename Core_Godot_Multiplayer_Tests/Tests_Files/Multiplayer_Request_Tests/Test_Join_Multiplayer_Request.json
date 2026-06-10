@@ -1,0 +1,19 @@
+[
+  {
+    "$type": "Core_Godot_Multiplayer.Connect_Command, Core_Godot_Multiplayer",
+    "is_auth": false,
+    "connect": {
+      "$type": "Core_Godot_Multiplayer.Connect_Data, Core_Godot_Multiplayer",
+      "password": "Password",
+      "id": "3b347c2b-f837-0085-ec5e-64005393b30d"
+    },
+    "type": 0,
+    "sender_id": 0,
+    "reciver_id": 0,
+    "is_recived": false
+  },
+  {
+    "$type": "Core_Godot_Multiplayer.Network_Data, Core_Godot_Multiplayer",
+    "id": "7529404a-74cf-0f6c-f4be-c24d1e04eb4b"
+  }
+]

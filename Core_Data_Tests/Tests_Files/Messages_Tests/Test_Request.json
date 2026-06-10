@@ -1,0 +1,17 @@
+[
+  {
+    "$type": "Core_Data_Tests.Test_Data, Core_Data_Tests",
+    "id": "6f460c1a-755d-d8e4-ad67-65d5f519dbc8",
+    "children": [
+      {
+        "$type": "Core_Tests.Message_Data, Core_Tests",
+        "message": "Handle",
+        "id": "3b347c2b-f837-0085-ec5e-64005393b30d"
+      },
+      {
+        "$type": "Core_Data_Tests.Test_Data, Core_Data_Tests",
+        "id": "7529404a-74cf-0f6c-f4be-c24d1e04eb4b"
+      }
+    ]
+  }
+]

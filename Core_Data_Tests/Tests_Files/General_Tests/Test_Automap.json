@@ -1,0 +1,14 @@
+[
+  {
+    "$type": "Core_Data_Tests.Test_Data, Core_Data_Tests",
+    "id": "6f460c1a-755d-d8e4-ad67-65d5f519dbc8",
+    "children": [
+      {
+        "$type": "Core_Data_Tests.General_Tests+Automap_Other_Test_Data, Core_Data_Tests",
+        "value": 1,
+        "diffrent_value": 0,
+        "id": "3b347c2b-f837-0085-ec5e-64005393b30d"
+      }
+    ]
+  }
+]

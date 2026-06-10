@@ -1,0 +1,22 @@
+[
+  {
+    "$type": "Core_Data_Tests.Test_Data, Core_Data_Tests",
+    "id": "6f460c1a-755d-d8e4-ad67-65d5f519dbc8",
+    "children": [
+      {
+        "$type": "Core_Data_Tests.Test_Int_Data, Core_Data_Tests",
+        "test_value": 0,
+        "value": 2,
+        "id": "3b347c2b-f837-0085-ec5e-64005393b30d",
+        "children": [
+          {
+            "$type": "Core_Data_Tests.Test_Int_Data, Core_Data_Tests",
+            "test_value": 0,
+            "value": 2,
+            "id": "7529404a-74cf-0f6c-f4be-c24d1e04eb4b"
+          }
+        ]
+      }
+    ]
+  }
+]

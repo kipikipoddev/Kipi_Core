@@ -1,0 +1,18 @@
+[
+  {
+    "$type": "Core_Godot_Multiplayer.Network_Data, Core_Godot_Multiplayer",
+    "id": "a8fe98b5-b546-216a-8646-82fe10e4841a",
+    "children": [
+      {
+        "$type": "Core_Godot_Multiplayer.Host_Data, Core_Godot_Multiplayer",
+        "password": "Password",
+        "peers": [],
+        "id": "b48b57b4-66ef-b7f8-1024-46793638e1e7"
+      },
+      {
+        "$type": "Core_Godot_Multiplayer.Room_Server_Data, Core_Godot_Multiplayer",
+        "id": "bb4b1973-0a94-94c6-d607-ee88f16dff10"
+      }
+    ]
+  }
+]

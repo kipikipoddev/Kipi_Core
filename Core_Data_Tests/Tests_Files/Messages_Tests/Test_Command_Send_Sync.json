@@ -1,0 +1,43 @@
+[
+  {
+    "$type": "Core_Data_Tests.Test_Data, Core_Data_Tests",
+    "id": "6f460c1a-755d-d8e4-ad67-65d5f519dbc8",
+    "children": [
+      {
+        "$type": "Core_Tests.Message_Data, Core_Tests",
+        "message": "First_Handler",
+        "id": "3b347c2b-f837-0085-ec5e-64005393b30d"
+      },
+      {
+        "$type": "Core_Tests.Message_Data, Core_Tests",
+        "message": "Before_Handler",
+        "id": "7529404a-74cf-0f6c-f4be-c24d1e04eb4b"
+      },
+      {
+        "$type": "Core_Tests.Message_Data, Core_Tests",
+        "message": "Data_Handler",
+        "id": "a8fe98b5-b546-216a-8646-82fe10e4841a"
+      },
+      {
+        "$type": "Core_Tests.Message_Data, Core_Tests",
+        "message": "Test_Command_Handler",
+        "id": "b48b57b4-66ef-b7f8-1024-46793638e1e7"
+      },
+      {
+        "$type": "Core_Tests.Message_Data, Core_Tests",
+        "message": "Async_Handler",
+        "id": "bb4b1973-0a94-94c6-d607-ee88f16dff10"
+      },
+      {
+        "$type": "Core_Tests.Message_Data, Core_Tests",
+        "message": "After_Handler",
+        "id": "c799a739-3679-4e5b-9f46-98216ef1eb4e"
+      },
+      {
+        "$type": "Core_Tests.Message_Data, Core_Tests",
+        "message": "Last_Handler",
+        "id": "f78b9a65-c998-a986-91f6-dde87770c5a2"
+      }
+    ]
+  }
+]

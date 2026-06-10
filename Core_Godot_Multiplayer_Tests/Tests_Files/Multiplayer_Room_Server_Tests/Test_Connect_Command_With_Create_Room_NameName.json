@@ -1,0 +1,79 @@
+[
+  {
+    "$type": "Core_Godot_Multiplayer.Connected_Command, Core_Godot_Multiplayer",
+    "connected": {
+      "$type": "Core_Godot_Multiplayer.Connected_Data, Core_Godot_Multiplayer",
+      "peer_id": 0,
+      "id": "8f3f3625-1a9f-3c6e-bdfc-1c4d72a426e5",
+      "children": [
+        {
+          "$type": "Core_Godot_Multiplayer.Room_Data, Core_Godot_Multiplayer",
+          "name": "Name",
+          "ip": "127.0.0.1",
+          "port": 1,
+          "id": "4ed6cbf8-c06f-be1d-cf6e-afe3ebe34a24"
+        }
+      ]
+    },
+    "type": 1,
+    "sender_id": 0,
+    "reciver_id": 0,
+    "is_recived": false
+  },
+  {
+    "$type": "Core_Godot_Multiplayer.Connected_Command, Core_Godot_Multiplayer",
+    "connected": {
+      "$type": "Core_Godot_Multiplayer.Connected_Data, Core_Godot_Multiplayer",
+      "peer_id": 0,
+      "id": "0767d695-09cd-4ce8-53b2-b0707a6d7336",
+      "children": [
+        {
+          "$type": "Core_Godot_Multiplayer.Room_Data, Core_Godot_Multiplayer",
+          "name": "NameName",
+          "ip": "127.0.0.1",
+          "port": 1,
+          "id": "6e622c67-2200-cd16-5d0d-39a201484c0f"
+        }
+      ]
+    },
+    "type": 1,
+    "sender_id": 0,
+    "reciver_id": 0,
+    "is_recived": false
+  },
+  {
+    "$type": "Core_Godot_Multiplayer.Network_Data, Core_Godot_Multiplayer",
+    "id": "a8fe98b5-b546-216a-8646-82fe10e4841a",
+    "children": [
+      {
+        "$type": "Core_Godot_Multiplayer.Host_Data, Core_Godot_Multiplayer",
+        "password": "Password",
+        "peers": [
+          0,
+          0
+        ],
+        "id": "b48b57b4-66ef-b7f8-1024-46793638e1e7"
+      },
+      {
+        "$type": "Core_Godot_Multiplayer.Room_Server_Data, Core_Godot_Multiplayer",
+        "id": "bb4b1973-0a94-94c6-d607-ee88f16dff10",
+        "children": [
+          {
+            "$type": "Core_Godot_Multiplayer.Room_Data, Core_Godot_Multiplayer",
+            "name": "Name",
+            "ip": "127.0.0.1",
+            "port": 1,
+            "id": "4ed6cbf8-c06f-be1d-cf6e-afe3ebe34a24"
+          },
+          {
+            "$type": "Core_Godot_Multiplayer.Room_Data, Core_Godot_Multiplayer",
+            "name": "NameName",
+            "ip": "127.0.0.1",
+            "port": 1,
+            "id": "6e622c67-2200-cd16-5d0d-39a201484c0f"
+          }
+        ]
+      }
+    ]
+  }
+]

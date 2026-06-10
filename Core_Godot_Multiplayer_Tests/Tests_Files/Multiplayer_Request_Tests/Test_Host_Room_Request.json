@@ -1,0 +1,35 @@
+[
+  {
+    "$type": "Core_Godot_Multiplayer.Connect_Command, Core_Godot_Multiplayer",
+    "is_auth": false,
+    "connect": {
+      "$type": "Core_Godot_Multiplayer.Connect_Data, Core_Godot_Multiplayer",
+      "password": "Password",
+      "id": "b48b57b4-66ef-b7f8-1024-46793638e1e7",
+      "children": [
+        {
+          "$type": "Core_Godot_Multiplayer.Create_Room_Data, Core_Godot_Multiplayer",
+          "key": "Name",
+          "max_clients": 2,
+          "id": "3b347c2b-f837-0085-ec5e-64005393b30d"
+        }
+      ]
+    },
+    "type": 0,
+    "sender_id": 0,
+    "reciver_id": 0,
+    "is_recived": false
+  },
+  {
+    "$type": "Core_Godot_Multiplayer.Network_Data, Core_Godot_Multiplayer",
+    "id": "bb4b1973-0a94-94c6-d607-ee88f16dff10",
+    "children": [
+      {
+        "$type": "Core_Godot_Multiplayer.Create_Room_Data, Core_Godot_Multiplayer",
+        "key": "Name",
+        "max_clients": 2,
+        "id": "3b347c2b-f837-0085-ec5e-64005393b30d"
+      }
+    ]
+  }
+]
